@@ -68,6 +68,7 @@ Associations:
 
 * `track_length` is stored in seconds
 * `artwork_url` is automatically set to a user's `profile_pic_url` if no `artwork_url` is given
+* `artwork_url` will have a default image if neither `artwork_url` or a user's `profile_pic_url` are given
 
 Associations:
 * a `track` belongs to a `user`
