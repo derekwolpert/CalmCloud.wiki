@@ -1,6 +1,6 @@
 # MVP List
 
-Calmcloud, a Mixcloud clone, is online music streaming service that allows users to upload long-form audio content that can be interacted with by other users.
+Calmcloud, a Mixcloud clone, is online audio streaming service that allows users to upload long-form audio content that can be interacted with by other users and visitors.
 
 ***
 
