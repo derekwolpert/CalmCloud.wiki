@@ -66,6 +66,9 @@ Associations:
 | `created_at`   | datetime  | not null              |
 | `updated_at`   | datetime  | not null              |
 
+* `track_length` is stored in seconds
+* `artwork_url` is automatically set to a user's `profile_pic_url` if no `artwork_url` is given
+
 Associations:
 * a `track` belongs to a `user`
 * a `track` has many `comments`
