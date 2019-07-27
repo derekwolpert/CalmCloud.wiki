@@ -24,7 +24,7 @@ Calmcloud, a Mixcloud clone, is online audio streaming service that allows users
 * displays a user's `display_name`, profile picture, timestamp, comment body with a comment
 * support for one level on nest commenting
 
-### 6. Profile page (08/09/2019, 1.5 days)
+### 6. Profile page (08/08/2019, 1 days)
 * users have a public profile that is visible to other users/visitors
 * users can modify their visible profile information
 
