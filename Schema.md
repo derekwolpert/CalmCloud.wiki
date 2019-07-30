@@ -53,18 +53,19 @@ Associations:
 
 ### `tracks`
 
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| `id`           | integer   | not null, primary key |
-| `user_id`      | integer   | not null, foreign key |
-| `title`        | string    | not null              |
-| `audio_url`    | string    | not null              |
-| `track_length` | integer   | not null              |
-| `play_count`   | integer   | not null              |
-| `description`  | text      | optional              |
-| `artwork_url`  | string    | optional              |
-| `created_at`   | datetime  | not null              |
-| `updated_at`   | datetime  | not null              |
+| column name        | data type | details               |
+|--------------------|-----------|-----------------------|
+| `id`               | integer   | not null, primary key |
+| `user_id`          | integer   | not null, foreign key |
+| `title`            | string    | not null              |
+| `audio_url`        | string    | not null              |
+| `track_length`     | integer   | not null              |
+| `play_count`       | integer   | not null              |
+| `description`      | text      | optional              |
+| `artwork_url`      | string    | optional              |
+| `background_color` | string    | optional              |
+| `created_at`       | datetime  | not null              |
+| `updated_at`       | datetime  | not null              |
 
 * `track_length` is stored in seconds
 * `artwork_url` is automatically set to a user's `profile_pic_url` if no `artwork_url` is given
