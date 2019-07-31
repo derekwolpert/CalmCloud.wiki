@@ -10,3 +10,4 @@ Welcome to the CalmCloud wiki!
 * [Schema](Schema)
 * [Sample State](Sample-State)
 * [Backend Routes](Backend-Routes)
+* [Frontend Routes](Frontend-Routes)
