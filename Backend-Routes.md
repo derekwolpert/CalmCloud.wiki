@@ -49,8 +49,8 @@
 
 ## favorites
 
-* `POST /api/tracks/:track_id/comments`
-* `DELETE /api/tracks/:track_id/comments`
+* `POST /api/tracks/:track_id/favorities`
+* `DELETE /api/tracks/:track_id/favorities`
 
 ***
 
