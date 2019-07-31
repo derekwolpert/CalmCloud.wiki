@@ -39,6 +39,8 @@
 
 * `/:username/:track.title`
   * `TrackShow`
+  * `TrackCommentsIndex`
+    * `TrackCommentIndexItem`
 
 * `/:username`
   * `UserShow`
@@ -49,5 +51,6 @@
 * `/:username/following`
   * `Userfollowings`
 
-* `/settings/profile` & `/settings/account` (different user attributes to edit)
+* `/settings/profile` & `/settings/account`
+(different user attributes to edit)
    * `UserEdit`
