@@ -2,6 +2,8 @@
 
 ***
 
+### `General Structure:`
+
 * `root`
   * `App`
     * `NavBar`
@@ -9,6 +11,10 @@
     * `SideFooter`
 
 (login and signup forms are rendered through a pop up)
+
+***
+
+### `Main Content:`
 
 * `/`
   * `SplashPage`
