@@ -2,7 +2,7 @@ Welcome to the CalmCloud wiki!
 
 ***
 
-# Bluebird Design Documents
+# CalmCloud Proposal Design Documents
 
 ***
 
